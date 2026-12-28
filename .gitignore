@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Recordings and car configuration files hold the VIN and phone data
+recordings/
+*.log
+*.asc
+*.blf
+*.elm
+*.ab
