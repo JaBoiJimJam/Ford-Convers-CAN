@@ -17,7 +17,7 @@ The Convers+ is the colour instrument cluster of the Ford Mondeo Mk4, S-Max Mk1,
 | Navigation | All 23 symbol types, side roads, distance, destination lists |
 | Volume | Pop-ups for all five levels |
 
-**Not solved:** DAB. **Unfinished:** climate. The cluster does not display any climate information; the goal is to show it on an aftermarket radio, and possibly control it from there. So far it has only been recorded. **Not tried:** sending in a car, or to a facelift cluster. See [Still open](docs/protocol.md#still-open).
+**Not solved:** DAB. **Unfinished:** climate. The cluster does not display any climate information; the goal is to show it on an aftermarket radio, and possibly control it from there. So far it has only been recorded. **Barely tried in a car:** one short test with an early script showed the audio menu and the CD screen on a facelift cluster. The simulator here has only run on the bench. See [Still open](docs/protocol.md#still-open).
 
 ## Documentation
 

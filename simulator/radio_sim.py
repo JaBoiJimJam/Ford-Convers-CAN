@@ -219,7 +219,7 @@ class RadioSim:
 
     def frame_2e7(self, now):
         if self.source == "ipod":
-            return min(int(now - self.ipod_since), 0xFFFE).to_bytes(2, "big") + hexa("FFFF00000000")
+            return min(int(now - self.ipod_since) + 100, 0xFFFE).to_bytes(2, "big") + hexa("FFFF00000000")
         if self.source == "usb":
             return b"\xff\xff" + (int(now - self.usb_since) + 100).to_bytes(2, "big") + bytes(4)
         return hexa("FFFFFFFF00000000")

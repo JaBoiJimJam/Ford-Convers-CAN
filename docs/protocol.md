@@ -351,7 +351,7 @@ With an iPod, b2–b4 are `05 01 41`. With a USB stick they are `20 10 11`.
 
 For each new track, first clear the old text with `46 14 11`, `42 14 11`, `3F 14 11` and `45 14 11` on both `4C7` and `4C2`. Then send the text, and send it once more about 1.4 s later. Without this the title and artist didn't show.
 
-**Playing time:** iPod `2E7` = `<seconds> FF FF`. USB `2E7` = `FF FF <seconds + 100>`, and `2E8` b2–b3 = track number. Bluetooth audio `2EC` = `<seconds + 100>`, or `FF FF` when unused. All are two bytes, and the 100 is decimal. A time that jumps back makes the screen pop up again.
+**Playing time:** iPod `2E7` = `<seconds + 100> FF FF`. USB `2E7` = `FF FF <seconds + 100>`, and `2E8` b2–b3 = track number. Bluetooth audio `2EC` = `<seconds + 100>`, or `FF FF` when unused. All are two bytes, and the 100 is decimal. A time that jumps back makes the screen pop up again.
 
 ### iPod lists
 
@@ -667,7 +667,7 @@ These IDs stayed on the test car's MM-CAN with no radio fitted:
 
 They are probably the Bluetooth module's. That module would also answer the cluster's phone and iPod requests. So to replace the phone or iPod side, it has to be off the bus, or your device must leave all of this to it. A radio adapter may use IDs of its own, so record the bus with your radio fitted first.
 
-**No cluster has been driven in a car yet.** Everything here was sent on the bench only.
+**Only one short test has been done in a car.** An early script, not the simulator in this repository, sent on the MM-CAN of a Ford Mondeo Mk4 with a facelift cluster. The cluster showed the audio menu, and the CD/MP3 screen with text and a track number. Scrolling a list only gave "Loading data". Everything else here was sent on the bench only.
 
 ## Still open
 
